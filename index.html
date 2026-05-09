@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alarm</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="clock-wrap">
+      <div id="current-time" class="current-time">00:00:00</div>
+    </div>
+
+    <div class="add-alarm-wrap">
+      <input type="time" id="alarm-input" />
+      <input type="text" id="alarm-label" placeholder="メモ（任意）" maxlength="30" />
+      <button id="add-btn">追加</button>
+    </div>
+
+    <ul id="alarm-list" class="alarm-list"></ul>
+  </div>
+
+  <div id="ring-overlay" class="ring-overlay hidden">
+    <div class="ring-box">
+      <div class="ring-icon">⏰</div>
+      <div id="ring-message" class="ring-message">アラーム！</div>
+      <button id="stop-btn">止める</button>
+    </div>
+  </div>
+
+  <audio id="alarm-audio" loop>
+    <source src="alarm.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
